@@ -2935,8 +2935,8 @@
     <script>
         // التأكد من تحميل الصفحة بالكامل قبل تشغيل الكود
         document.addEventListener('DOMContentLoaded', function() {
-            const form = document.getElementById('loginForm');
-            const submitBtn = document.getElementById('submitBtn');
+            const form = document.getElementById('login_form');
+            const submitBtn = document.getElementById('btnsubmit');
 
             // التحقق من وجود النموذج لتجنب الأخطاء الصامتة
             if (!form) {
@@ -2948,11 +2948,11 @@
                 // 1. هذا السطر هو الأهم: يمنع إعادة تحميل الصفحة أو الانتقال
                 e.preventDefault();
 
-                const email = document.getElementById('email').value;
-                const password = document.getElementById('password').value;
+                const email = document.getElementById('m_login_email').value;
+                const password = document.getElementById('m_login_password').value;
 
                 // تغيير نص الزر ليعرف المستخدم أن العملية بدأت
-                const originalBtnText = submitBtn.innerText;
+                const originalBtnText = btnsubmit.innerText;
                 submitBtn.innerText = "جاري الإرسال...";
                 submitBtn.disabled = true;
 
